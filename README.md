@@ -16,7 +16,8 @@ Pour lancer le Jeu, il suffit de run le projet (faire attention aux versions com
 Pour profitez d'une meilleur expérience jouez avec le son, car le jeu en contient. 
 Une fois le jeu lancé vous aurez l'écran d'accueil à vous de choisir si vous souhaitez jouez en solo ou en duo. 
 
-Touches : 
+Touches :
+
     Mode solo : 
         left arrow : se déplacer à gauche 
         right arrow : se déplacer à droite
