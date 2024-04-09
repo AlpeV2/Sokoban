@@ -8,7 +8,7 @@ public class TP extends Case{
     private Point p; //Coordonnées de la case de TP
     public Point a_tp; //Coordonnées de la case sur laquelle il faudra se téléporter
 
-    public int id; //id de la case TP
+    private int id; //id de la case TP
     private boolean parcourus=false;
 
     public TP(Jeu _jeu){super(_jeu);}

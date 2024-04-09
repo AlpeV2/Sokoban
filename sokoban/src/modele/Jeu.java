@@ -17,7 +17,7 @@ public class Jeu extends Observable {
     public  int SIZE_Y = 20;
     private Outil outil;
 
-    private Bloc[] b;
+
 
     private boolean mode_2_joueurs;
 
@@ -26,6 +26,7 @@ public class Jeu extends Observable {
 
     private Boolean second_heros_present = false;
 
+    private Bloc[] b;
     private Bloc_sans_objt[] b_s_o;     //Tableau de bloc qui ne permettent pas de remplir le niveau
     private int numero_niveau;          //Le numero du niveau actuel
     private int total_niveau = 4;       //Le total de niveau a saisir manuellement
